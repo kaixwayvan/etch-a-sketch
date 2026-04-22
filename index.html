@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>etch-a-sketch</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>etch-a-sketch</h1>
-        <nav>
-            <p>Pick a Color: </p>
-        </nav>
-    </header>
+  <div class="controls">
+    <input type="number" id="gridSizeInput" placeholder="Grid size (1-100)" />
+    <button id="resizeBtn">Resize</button>
 
-    <!--
-    <footer>
-        <p>Developed by kaixwayvan</p>
-        <a><img></a>
-    </footer>
-    -->
+    <button id="modeBlack">Black</button>
+    <button id="modeGray">Gray</button>
+    <button id="modePastel">Pastel</button>
+  </div>
+
+  <div id="container"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
