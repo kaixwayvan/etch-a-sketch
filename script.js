@@ -6,9 +6,8 @@ const modeBlack = document.getElementById("modeBlack");
 const modeGray = document.getElementById("modeGray");
 const modePastel = document.getElementById("modePastel");
 
-let currentMode = "black"; // default
+let currentMode = "black";
 
-// 🎯 Create Grid
 function createGrid(size) {
   container.innerHTML = "";
 
@@ -21,7 +20,6 @@ function createGrid(size) {
     square.style.flexBasis = `${100 / size}%`;
     square.style.height = `${960 / size}px`;
 
-    // track opacity for shading
     square.dataset.opacity = 0;
 
     square.addEventListener("mouseover", () => {
@@ -50,7 +48,6 @@ function createGrid(size) {
   }
 }
 
-// 🔄 Resize Grid
 resizeBtn.addEventListener("click", () => {
   let size = parseInt(input.value);
 
@@ -62,10 +59,8 @@ resizeBtn.addEventListener("click", () => {
   createGrid(size);
 });
 
-// 🎨 Mode Switching
 modeBlack.addEventListener("click", () => (currentMode = "black"));
 modeGray.addEventListener("click", () => (currentMode = "gray"));
 modePastel.addEventListener("click", () => (currentMode = "pastel"));
 
-// default grid
 createGrid(16);
